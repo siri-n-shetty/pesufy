@@ -6,6 +6,8 @@ prev: docs/fourth_page
 next: docs/folder/leaf
 ---
 
+[Placements - 2027](https://docs.google.com/spreadsheets/d/1oXu0nohK-usJLs0_jgGedA0kGGaSnI85plqvPqS6FEs/edit?usp=sharing)
+
 [Placements - 2026 (CSE)](https://docs.google.com/spreadsheets/d/1TWHZI7pmkmSPa5HXbGXXNqrITgOaB8UaW9kP0bLv_FY/edit?usp=sharing)
 
 [Placements - 2026 (MCA)](https://docs.google.com/spreadsheets/d/1vOc-kNCMhCieTbE80RG7mfIJWCv3KZzqFyhjweAX00Q/edit?usp=sharing)
