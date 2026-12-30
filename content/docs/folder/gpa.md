@@ -8,7 +8,7 @@ next: docs/folder/fy
 
 * *Total Credits Required*: To graduate, you'll need to accumulate a total of **160** credits.
 * *Courses and Credits*: Your credits come from the courses you take throughout your program. These courses are typically assigned credit values of 5, 4, 3 or 2.
-* *Earning Credits*: You earn the full credit value of a course by passing the exam and achieving a grade in the range of **A to E**.
+* *Earning Credits*: You earn the full credit value of a course by passing the exam and achieving a grade in the range of **S to E**.
 * *Failing Grades*: If you receive an **F** grade in a course, you won't earn any credits for that course.
 * *No Partial Credits*: The system is **all-or-nothing**. You either earn the full credit value or none at all. There are no partial credits awarded.
 
@@ -27,16 +27,16 @@ Your GPA (Grade Point Average) reflects your overall academic performance. Here'
 
 ## Calculation of SGPA 
 
-| Letter Grade | Meaning | Marks Range | Grade Point Average 
+| Letter Grade | Performance | Marks Range | Grade Point |
 |:-------------:|:-----------:|:------:|:--------------------------:|
 | S | Outstanding | 90 - 100 | 10 |
 | A | Excellent | 80 - 89 | 9 |
-| B | Very good | 70 - 79 | 8 | 
+| B | Very Good | 70 - 79 | 8 | 
 | C | Good | 60 - 69 | 7 |
 | D | Fair | 50 - 59 | 6 |
 | E | Satisfactory | 40 - 49 | 5 |
-| F | Fail | 0 - 39 | 4 |
-| W | Withdrawn | - | 0 | 
+| F | Fail | 0 - 39 | 0 |
+| W | Withdraw | - | 0 | 
 | AP | Audit Pass | 40 - 100 | 0 |
 | AF | Audit Fail | 0 - 39 | 0 |
 
@@ -45,7 +45,9 @@ Your GPA (Grade Point Average) reflects your overall academic performance. Here'
     src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
 </script>
 
-$$\text{SGPA} = \frac{\sum (\text{(credits of course)} \times \text{grade received in course})}{\sum \text{credits}}$$
+$$\text{SGPA} = \frac{\sum (\text{course credits} \times \text{grade points})}{\sum \text{course credits}}$$
+
+Both sums cover all the courses with letter grades in the current semester, **including any F grades**. An F adds 0 grade points, but its credits still count in the denominator.
 
 
 ## Calculation of CGPA 
@@ -54,4 +56,24 @@ $$\text{SGPA} = \frac{\sum (\text{(credits of course)} \times \text{grade receiv
     src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
 </script>
 
-$$\text{CGPA} = \frac{\sum (\text{credits\_taken} \times \text{SGPA})}{\sum \text{credits\_taken}}$$
+$$\text{CGPA} = \frac{\sum (\text{course credits} \times \text{grade points})}{\sum \text{course credits}}$$
+
+This is the same formula as SGPA, but it covers all the courses with letter grades (**including F**) up to the end of the current semester.
+
+## Percentage and Class Equivalence
+
+To convert your SGPA or CGPA into a percentage:
+
+$$\text{Percentage} = (\text{SGPA or CGPA} - 0.75) \times 10$$
+
+For example, a CGPA of 8.50 is (8.50 - 0.75) × 10 = **77.5%**.
+
+| CGPA | Class / Division |
+|:-------------:|:-----------:|
+| ≥ 9.50 | First Class with Exemplary |
+| ≥ 7.75 and < 9.50 | First Class with Distinction |
+| ≥ 6.75 and < 7.75 | First Class |
+| ≥ 5.75 and < 6.75 | Second Class |
+| ≥ 5.00 and < 5.75 | Pass Class |
+
+**Note**: The grade scale, percentage formula and classes on this page do not apply to B. Pharm, M. Pharm and B.Sc Nursing, which follow a different scale.
